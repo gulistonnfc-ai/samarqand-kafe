@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samarqand kafe — Menyu</title>
+  <meta name="description" content="Samarqand kafe elektron menyusi. Narxlar, rasmlar va kategoriyalar." />
+  <link rel="icon" type="image/jpeg" href="assets/logo/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo/logo.jpg" alt="Logo" class="brand-logo" id="brandLogo" />
+        <div class="brand-text">
+          <h1 id="siteName">Samarqand kafe</h1>
+          <p id="siteTagline">Asl Samarqand ta'mi</p>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Til tanlash">
+        <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+        <button type="button" class="lang-btn" data-lang="ru">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="categories" id="categories" aria-label="Kategoriyalar"></nav>
+    <section class="menu-grid" id="menuGrid" aria-live="polite"></section>
+    <p class="empty" id="empty" hidden></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footerText">© 2026 Samarqand Milliy Osh Markazi</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
