@@ -6,14 +6,14 @@
 
 const CATEGORIES = [
   { id: "all", name: { uz: "Barchasi", ru: "Все" } },
-  { id: "manti", name: { uz: "Manti va somsa", ru: "Манты и самса" } },
   { id: "suyuq", name: { uz: "Suyuq taomlar", ru: "Первые блюда" } },
   { id: "lagmon", name: { uz: "Lagmonlar", ru: "Лагманы" } },
+  { id: "manti", name: { uz: "Manti va somsa", ru: "Манты и самса" } },
   { id: "shashlik", name: { uz: "Shashliklar", ru: "Шашлыки" } },
   { id: "qozon", name: { uz: "Qozon taomlari", ru: "Блюда из казана" } },
   { id: "salat", name: { uz: "Salatlar", ru: "Салаты" } },
-  { id: "baliq", name: { uz: "Baliq taomlari", ru: "Рыбные блюда" } },
-  { id: "non", name: { uz: "Non", ru: "Хлеб" } },
+  { id: "baliq", name: { uz: "Baliq taomlar", ru: "Рыбные блюда" } },
+  { id: "non", name: { uz: "Non va qo'shimcha", ru: "Хлеб и доп." } },
   { id: "toplam", name: { uz: "To'plamlar", ru: "Комплекты" } },
   { id: "ichimlik", name: { uz: "Ichimliklar", ru: "Напитки" } },
 ];
@@ -54,6 +54,15 @@ const MENU = [
     price: 25000,
     image: "mastava.webp",
     popular: false,
+  },
+  {
+    id: 38,
+    category: "suyuq",
+    name: { uz: "Qo'y shorva (1 porsiya)", ru: "Шурпа из баранины (1 порция)" },
+    desc: { uz: "Qo'y go'shti va sabzavotlar bilan", ru: "С бараниной и овощами" },
+    price: 35000,
+    image: "qoy-shorva.jpg",
+    popular: true,
   },
   {
     id: 19,
@@ -171,6 +180,24 @@ const MENU = [
     desc: { uz: "Tovuq va parmezan bilan", ru: "С курицей и пармезаном" },
     price: 45000,
     image: "sezir-salat.jpg",
+    popular: false,
+  },
+  {
+    id: 39,
+    category: "salat",
+    name: { uz: "Achchiq-chuchuk", ru: "Ачичук" },
+    desc: { uz: "Pomidor va piyozli salat", ru: "Салат из помидоров и лука" },
+    price: 10000,
+    image: "achuchuk-salat.jpg",
+    popular: false,
+  },
+  {
+    id: 40,
+    category: "salat",
+    name: { uz: "Nareznoy", ru: "Нарезка" },
+    desc: { uz: "Yangi sabzavotlar assorti", ru: "Ассорти из свежих овощей" },
+    price: 10000,
+    image: "nareznoy.jpg",
     popular: false,
   },
   {
